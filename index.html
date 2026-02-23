@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Menu | Полный функционал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <span></span> BurgerMenu Pro
+            </a>
+
+            <button class="burger" id="burgerBtn">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+
+        </nav>
+    </header>
+
+       <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Меню</h2>
+        </div>
+        <button class="close-sidebar" id="closeSidebar">&times;</button>
+        <ul class="sidebar-menu">
+            <li><a href="#home" class="active"><i></i> Главная</a></li>
+            <li><a href="#features"><i></i> Возможности</a></li>
+            <li><a href="#about"><i></i> О нас</a></li>
+            <li><a href="#contact"><i></i> Контакты</a></li>
+            <li><a href="#"><i></i> Настройки</a></li>
+            <li><a href="#"><i></i> Помощь</a></li>
+            <li><a href="#" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; margin-top: 20px;">
+                <i></i> Начать сейчас
+            </a></li>
+        </ul>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <div class="info-panel">
+            <p>Нажмите на иконку в правом верхнем углу, чтобы открыть меню</p>
+        </div>
+
+        <section class="hero" id="home">
+            <h1>Профессиональное бургер-меню</h1>
+            <p>Полнофункциональное решение с плавными анимациями, адаптивным дизайном и удобной навигацией для любого устройства</p>
+            <a href="#features" class="btn">Изучить возможности</a>
+        </section>
+
+        <section class="features" id="features">
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <h3>Адаптивный дизайн</h3>
+                <p>Идеально работает на всех устройствах: от смартфонов до 4K мониторов</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Быстродействие</h3>
+                <p>Мгновенное открытие с плавными анимациями и оптимизированным кодом</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <h3>Стильный дизайн</h3>
+                <p>Современные градиенты, тени и эффекты для приятного пользовательского опыта</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BurgerMenu Pro. Все права защищены.</p>
+        <p style="margin-top: 1rem; color: #FFD700;">Создано с ЭНТУЗИАЗМОМ для современного веба</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
